@@ -1,0 +1,9 @@
+Hash Function     Collisions     Collision Rate (%)  
+--------------------------------------------------  
+SDBM                  4                 7.14286  
+AP                    2                 3.57143  
+RS                    2                 3.57143  
+BKDR                  0                 0.00000  
+---------------------------------------------------
+
+Link:http://www.partow.net/programming/hashfunctions/index.html
